@@ -21,7 +21,7 @@
 | `CON_Headroom` | A | 3 | 4, charger |
 | `CON_WorstPhase` | A | 3 | logging |
 | `CON_PowerTotal` | W | 3 | 8 |
-| `CON_GridAlive`, `CON_GridLost` | 0/1 | 3 | 4, 9 |
+| `CON_GridAlive`, `CON_GridLost` | 0/1 | 3 | 4, 8, 9 |
 | `CON_ShedLevel` | 0 to 4 | 4 | 9, or 5 and 7 directly |
 | `CON_HpOffset` | K | 5 | 6 |
 | `CON_HpPreload` | 0/1 | 5 | 6 |
@@ -33,8 +33,8 @@
 | Failure | Detected by | Result |
 |---|---|---|
 | No valid prices | `HasSpread`, immediately | `PriceLevel` 1, no offset |
-| Price module stopped | watchdog, 2.5 hours (45 minutes for the fast copy) | `PriceLevel` 1 |
-| Meter unreachable | watchdog, 30 seconds | `ShedLevel` 0, nothing is shed |
+| Price module stopped | watchdog, 2.5 hours | `PriceLevel` 1 |
+| Meter unreachable | watchdog, 30 seconds | `ShedLevel` 0, nothing is shed, house energy is not counted |
 | Heat pump does not respond | `NoResponse`, 20 minutes | message, no automatic action |
 | HomeServer down | not detected here | actuators keep their last state |
 

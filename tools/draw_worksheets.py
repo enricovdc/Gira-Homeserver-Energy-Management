@@ -33,7 +33,7 @@ def con(c, pairs, k="con", name="Connector out"): return B(k, c, name, "", pairs
 def outb(c, pairs, k="out", name="Output box"): return B(k, c, name, "", pairs, [], "out")
 
 
-def price(suffix, block, ahead, dogsec):
+def price(suffix, block, ahead):
     return [
         B("m", 0, f"PriceCurve{suffix}", "Day ahead price curve [20501]",
           [("Trigger", None), ("SourceUrl", None), ("IntervalParam", None), ("BlockMinutes", block), ("Surcharge", 0.12),
@@ -43,23 +43,24 @@ def price(suffix, block, ahead, dogsec):
         cmp("ch", 1, "Cheap", "<=", "m.PriceNow", "m.ThrCheap"),
         cmp("ex", 1, "Expensive", ">=", "m.PriceNow", "m.ThrExpensive"),
         cmp("ah", 1, "ExpensiveAhead", ">=", "m.MaxAhead", "m.ThrExpensive"),
-        cmp("sp", 1, "HasSpread", ">", "m.ThrExpensive", "m.ThrCheap"),
-        dog("wd", 1, "PriceAlive", dogsec, "m.Heartbeat"),
-        gate("co", 2, "CheapOk", "ch.A3 (sbc)", "sp.A3 (sbc)", "wd.A2 alive"),
-        gate("pr", 2, "Preload", "ch.A3 (sbc)", "ah.A3 (sbc)", "sp.A3 (sbc)", "wd.A2 alive"),
-        gate("eo", 2, "ExpensiveOk", "ex.A3 (sbc)", "sp.A3 (sbc)", "wd.A2 alive"),
-        add("a", 3, "OnePlusPreload", 1, "pr.A3 (sbc)"),
-        sub("s", 3, "CheapMinusExpensive", "co.A3 (sbc)", "eo.A3 (sbc)"),
-        add("l", 4, "LevelRaw", "a.A1", "s.A1"),
-        delay("st", 5, "Settle", 1, 1, "l.A1"),
-        con(6, [(f"CON_PriceLevel{suffix}", "st.A1"), (f"CON_PriceNow{suffix}", "m.PriceNow"),
+        sub("sd", 1, "Spread", "m.ThrExpensive", "m.ThrCheap"),
+        dog("wd", 1, "PriceAlive", 9000, "m.Heartbeat"),
+        cmp("sp", 2, "HasSpread", ">", "sd.A1", 0.03),
+        gate("co", 3, "CheapOk", "ch.A3 (sbc)", "sp.A3 (sbc)", "wd.A2 alive"),
+        gate("pr", 3, "Preload", "ch.A3 (sbc)", "ah.A3 (sbc)", "sp.A3 (sbc)", "wd.A2 alive"),
+        gate("eo", 3, "ExpensiveOk", "ex.A3 (sbc)", "sp.A3 (sbc)", "wd.A2 alive"),
+        add("a", 4, "OnePlusPreload", 1, "pr.A3 (sbc)"),
+        sub("s", 4, "CheapMinusExpensive", "co.A3 (sbc)", "eo.A3 (sbc)"),
+        add("l", 5, "LevelRaw", "a.A1", "s.A1"),
+        delay("st", 6, "Settle", 1, 1, "l.A1"),
+        con(7, [(f"CON_PriceLevel{suffix}", "st.A1"), (f"CON_PriceNow{suffix}", "m.PriceNow"),
                 (f"CON_PriceAlive{suffix}", "wd.A2 alive")]),
     ]
 
 
 SHEETS = {
- "1-price-level-slow": Sheet("Worksheet 1 - Price level slow", "60 minute control blocks, for heat pumps and other thermal loads. Result 0 to 3, or 1 without usable prices.", price("Slow", 60, 6, 9000), 184),
- "2-price-level-fast": Sheet("Worksheet 2 - Price level fast", "15 minute control blocks, for loads that may switch often. Same logic as worksheet 1.", price("Fast", 15, 3, 2700), 184),
+ "1-price-level-slow": Sheet("Worksheet 1 - Price level slow", "60 minute control blocks, for heat pumps and other thermal loads. Result 0 to 3, or 1 without usable prices.", price("Slow", 60, 6), 184),
+ "2-price-level-fast": Sheet("Worksheet 2 - Price level fast", "15 minute control blocks, for loads that may switch often. Same logic as worksheet 1.", price("Fast", 15, 3), 184),
  "3-grid-budget": Sheet("Worksheet 3 - Grid budget", "Amperes left on the most loaded phase. Limit (22) is an example for a 3x25 A connection.", [
     B("m", 0, "P1Meter", "P1 live meter [20502]", [("Trigger", None), ("Url", None), ("PollSeconds", 2), ("NominalVoltage", 230)],
       ["CurrentL1", "CurrentL2", "CurrentL3", "PowerL1", "PowerL2", "PowerL3", "PowerTotal", "MonthlyPeak", "Heartbeat", "Status"]),
@@ -90,9 +91,8 @@ SHEETS = {
     add("a", 1, "BasePlusOffset", "in.HP_BaseSetpointDhw", "in.CON_HpOffset"), cmp("i", 1, "PumpIdle", "<", "in.HP_CompressorPower", 300),
     mx("lo", 2, "LowerLimit", "a.A1", 45.0), gate("g", 2, "PreloadButIdle", "in.CON_HpPreload", "i.A3 (sbc)"),
     mn("hi", 3, "UpperLimit", "lo.A1", 55.0), delay("nr", 3, "NoResponse", 1200, 0, "g.A3 (sbc)"),
-    delay("st", 4, "Settle", 5, 5, "hi.A1"),
-    outb(5, [("HP_DhwSetpoint", "st.A1"), ("GA_HpNoResponse", "nr.A1")])]),
- "7-switchable-consumers": Sheet("Worksheet 7 - Switchable consumers", "The template, drawn twice: price check, load check and one AND. Only the two yellow constants differ per consumer.", [
+    outb(4, [("HP_DhwSetpoint", "hi.A1"), ("GA_HpNoResponse", "nr.A1")])]),
+ "7-switchable-consumers": Sheet("Worksheet 7 - Switchable consumers", "The template, drawn twice: price check, load check and one AND. The pool only belongs here when it is heated with electricity.", [
     inp(["GA_Daylight", "GA_Presence", "FTN_Wish", "CON_PriceLevelFast", "CON_LoadLevel", "POOL_HeatWish", "POOL_CoverClosed"]),
     gate("v", 1, "FountainVisible", "in.GA_Daylight", "in.GA_Presence"),
     cmp("fp", 1, "FountainPriceOk", ">=", "in.CON_PriceLevelFast", 0), cmp("fl", 1, "FountainNotShed", "<", "in.CON_LoadLevel", 1),
@@ -101,12 +101,13 @@ SHEETS = {
     gate("pr", 2, "PoolRun", "in.POOL_HeatWish", "pp.A3 (sbc)", "pl.A3 (sbc)", "in.POOL_CoverClosed"),
     outb(3, [("FTN_PumpSwitch", "fr.A3 (sbc)"), ("POOL_HeatSwitch", "pr.A3 (sbc)")])]),
  "8-measurement": Sheet("Worksheet 8 - Measurement", "Runs from day one. One cost meter per load, plus one for everything that is not metered yet.", [
-    inp(["CON_PowerTotal", "HP_CompressorPower", "FTN_Power", "CON_PriceNowSlow", "CON_PriceNowFast", "GA_MonthReset"]),
-    sub("a", 1, "MinusHeatPump", "in.CON_PowerTotal", "in.HP_CompressorPower"), sub("b", 2, "MinusFountains", "a.A1", "in.FTN_Power"),
-    *[B(k, 3, n, "Energy and cost meter [20503]", [("Power", p), ("Price", pr), ("FlatPrice", pr), ("Reset", "in.GA_MonthReset")],
+    inp(["CON_PowerTotal", "CON_GridAlive", "HP_CompressorPower", "FTN_Power", "CON_PriceNowSlow", "CON_PriceNowFast", "GA_MonthReset"]),
+    mul("g", 1, "PowerIfAlive", "in.CON_PowerTotal", "in.CON_GridAlive"),
+    sub("a", 2, "MinusHeatPump", "g.A1", "in.HP_CompressorPower"), sub("b", 3, "MinusFountains", "a.A1", "in.FTN_Power"),
+    *[B(k, 4, n, "Energy and cost meter [20503]", [("Power", p), ("Price", pr), ("FlatPrice", pr), ("Reset", "in.GA_MonthReset")],
         ["EnergyKwh", "CostEur", "WeightedPrice", "FlatAvgPrice", "Ratio", "SavingEur", "Days", "Heartbeat", "Status"]) for k, n, p, pr in
-      [("h", "CostHeatPump", "in.HP_CompressorPower", "in.CON_PriceNowSlow"), ("t", "CostHouse", "in.CON_PowerTotal", "in.CON_PriceNowFast"), ("r", "CostRemainder", "b.A1", "in.CON_PriceNowFast")]],
-    outb(4, [("GA_HeatPumpRatio", "h.Ratio"), ("GA_HeatPumpSaving", "h.SavingEur"), ("GA_HouseKwh", "t.EnergyKwh"), ("GA_HouseRatio", "t.Ratio"), ("GA_RemainderKwh", "r.EnergyKwh"), ("GA_RemainderCost", "r.CostEur")])], 178),
+      [("h", "CostHeatPump", "in.HP_CompressorPower", "in.CON_PriceNowSlow"), ("t", "CostHouse", "g.A1", "in.CON_PriceNowFast"), ("r", "CostRemainder", "b.A1", "in.CON_PriceNowFast")]],
+    outb(5, [("GA_HeatPumpRatio", "h.Ratio"), ("GA_HeatPumpSaving", "h.SavingEur"), ("GA_HouseKwh", "t.EnergyKwh"), ("GA_HouseRatio", "t.Ratio"), ("GA_RemainderKwh", "r.EnergyKwh"), ("GA_RemainderCost", "r.CostEur")])], 178),
  "9-load-level": Sheet("Worksheet 9 - Load level", "Large connections only: adds the billed quarter hour peak. On a small connection, use CON_ShedLevel as CON_LoadLevel.", [
     inp(["GRD_PowerSite", "CON_GridAlive", "CON_ShedLevel"]),
     B("m", 1, "DemandBudget", "Demand period budget [20504]", [("Power", "in.GRD_PowerSite"), ("PeriodMinutes", 15), ("TargetKw", 40), ("MarginKw", 5), ("ResetMonth", None)],

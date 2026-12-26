@@ -9,6 +9,7 @@ assert price_level(.18, .20, .30, .25) == 2      # cheap
 assert price_level(.25, .20, .30, .35) == 1      # normal
 assert price_level(.32, .20, .30, .35) == 0      # expensive
 assert price_level(.25, .25, .25, .25) == 1      # flat day
+assert price_level(.249, .249, .251, .252) == 1  # nearly flat day: not worth shifting
 assert price_level(0, 0, 0, 0) == 1              # module has no valid data: all outputs 0
 assert price_level(.18, .20, .30, .35, alive=False) == 1
 

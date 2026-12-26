@@ -1,93 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1794 724" width="1794" height="724" role="img" aria-label="Worksheet 2 - Price level fast" font-family="Inter,Segoe UI,Tahoma,Arial,sans-serif"><rect width="1794" height="724" fill="#fff"/><rect x=".5" y=".5" width="1793" height="723" fill="none" stroke="#cbd5e1"/>
-<rect x="1" y="1" width="1792" height="44" fill="#f1f5f9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2078 719" width="2078" height="719" role="img" aria-label="Worksheet 2 - Price level fast" font-family="Inter,Segoe UI,Tahoma,Arial,sans-serif"><rect width="2078" height="719" fill="#fff"/><rect x=".5" y=".5" width="2077" height="718" fill="none" stroke="#cbd5e1"/>
+<rect x="1" y="1" width="2076" height="44" fill="#f1f5f9"/>
 <text x="24" y="20" font-size="14" font-weight="700" text-anchor="start" fill="#0f172a">Worksheet 2 - Price level fast</text>
 <text x="24" y="37" font-size="11" font-weight="400" text-anchor="start" fill="#475569">15 minute control blocks, for loads that may switch often. Same logic as worksheet 1.</text>
-<path d="M268 120L356 120 M268 248L356 248 M1548 368L1586 368 M268 692L1548 692 M256 288L268 288 M268 120L268 692 M1548 368L1548 692" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M268 120L356 120 M268 248L356 248 M1832 360L1870 360 M268 660L1832 660 M256 272L268 272 M268 120L268 660 M1832 360L1832 660" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
 <circle cx="268" cy="248" r="2.6" fill="#64748b"/>
-<circle cx="268" cy="288" r="2.6" fill="#64748b"/>
-<path d="M284 136L356 136 M284 520L356 520 M256 304L284 304 M284 136L284 520" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<circle cx="284" cy="304" r="2.6" fill="#64748b"/>
-<path d="M300 264L356 264 M300 392L356 392 M300 504L356 504 M256 320L300 320 M300 264L300 504" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="268" cy="272" r="2.6" fill="#64748b"/>
+<path d="M284 136L356 136 M284 520L356 520 M256 288L284 288 M284 136L284 520" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="284" cy="288" r="2.6" fill="#64748b"/>
+<path d="M300 264L356 264 M300 392L356 392 M300 504L356 504 M256 304L300 304 M300 264L300 504" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
 <circle cx="300" cy="392" r="2.6" fill="#64748b"/>
-<circle cx="300" cy="320" r="2.6" fill="#64748b"/>
-<path d="M292 376L356 376 M256 336L292 336 M292 336L292 376" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M276 664L356 664 M256 448L276 448 M276 448L276 664" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M576 224L606 224 M576 352L606 352 M540 152L576 152 M576 152L576 352" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<circle cx="576" cy="224" r="2.6" fill="#64748b"/>
-<path d="M568 240L606 240 M568 384L606 384 M568 496L606 496 M540 536L568 536 M568 240L568 536" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<circle cx="568" cy="384" r="2.6" fill="#64748b"/>
-<circle cx="568" cy="496" r="2.6" fill="#64748b"/>
-<path d="M584 256L606 256 M584 400L606 400 M584 512L606 512 M1556 384L1586 384 M584 701L1556 701 M540 648L584 648 M584 256L584 701 M1556 384L1556 701" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<circle cx="584" cy="400" r="2.6" fill="#64748b"/>
-<circle cx="584" cy="512" r="2.6" fill="#64748b"/>
-<circle cx="584" cy="648" r="2.6" fill="#64748b"/>
-<path d="M560 368L606 368 M540 408L560 408 M560 368L560 408" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M552 480L606 480 M540 280L552 280 M552 280L552 480" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M802 344L874 344 M790 384L802 384 M802 344L802 384" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M810 424L874 424 M790 256L810 256 M810 256L810 424" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M818 440L874 440 M790 512L818 512 M818 440L818 512" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M1070 368L1100 368 M1058 328L1070 328 M1070 328L1070 368" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M1078 384L1100 384 M1058 424L1078 424 M1078 384L1078 424" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M1296 392L1352 392 M1284 368L1296 368 M1296 368L1296 392" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<path d="M1564 352L1586 352 M1536 360L1564 360 M1564 352L1564 360" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
-<rect x="72" y="248" width="184" height="230" fill="#fff" stroke="#52525b"/>
-<rect x="72.5" y="248.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="79" y="262" font-size="11" font-weight="700" text-anchor="start" fill="#111827">PriceCurveFast</text>
-<text x="79" y="275" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Day ahead price curve [20501]</text>
+<circle cx="300" cy="304" r="2.6" fill="#64748b"/>
+<path d="M292 376L356 376 M256 320L292 320 M292 320L292 376" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M276 632L356 632 M256 432L276 432 M276 432L276 632" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M584 336L640 336 M540 504L584 504 M584 336L584 504" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M836 216L890 216 M836 344L890 344 M576 669L836 669 M540 152L576 152 M836 216L836 669 M576 152L576 669" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="836" cy="344" r="2.6" fill="#64748b"/>
+<path d="M844 232L890 232 M844 376L890 376 M844 488L890 488 M824 368L844 368 M844 232L844 488" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="844" cy="376" r="2.6" fill="#64748b"/>
+<circle cx="844" cy="368" r="2.6" fill="#64748b"/>
+<path d="M860 248L890 248 M860 392L890 392 M860 504L890 504 M1840 376L1870 376 M552 678L1840 678 M540 616L552 616 M860 248L860 678 M1840 376L1840 678 M552 616L552 678" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="860" cy="678" r="2.6" fill="#64748b"/>
+<circle cx="860" cy="392" r="2.6" fill="#64748b"/>
+<circle cx="860" cy="504" r="2.6" fill="#64748b"/>
+<path d="M852 360L890 360 M560 687L852 687 M540 408L560 408 M852 360L852 687 M560 408L560 687" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M868 472L890 472 M568 696L868 696 M540 280L568 280 M868 472L868 696 M568 280L568 696" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1086 320L1158 320 M1074 376L1086 376 M1086 320L1086 376" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1094 400L1158 400 M1074 248L1094 248 M1094 248L1094 400" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1102 416L1158 416 M1074 504L1102 504 M1102 416L1102 504" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1354 360L1384 360 M1342 304L1354 304 M1354 304L1354 360" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1362 376L1384 376 M1342 400L1362 400 M1362 376L1362 400" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1580 384L1636 384 M1568 360L1580 360 M1580 360L1580 384" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1848 344L1870 344 M1820 352L1848 352 M1848 344L1848 352" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<rect x="72" y="232" width="184" height="230" fill="#fff" stroke="#52525b"/>
+<rect x="72.5" y="232.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="79" y="246" font-size="11" font-weight="700" text-anchor="start" fill="#111827">PriceCurveFast</text>
+<text x="79" y="259" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Day ahead price curve [20501]</text>
+<rect x="68" y="268" width="8" height="8" fill="#5cb85c"/>
+<text x="81" y="275.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Trigger</text>
 <rect x="68" y="284" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="291.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Trigger</text>
+<text x="81" y="291.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">SourceUrl</text>
 <rect x="68" y="300" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="307.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">SourceUrl</text>
+<text x="81" y="307.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">IntervalParam</text>
 <rect x="68" y="316" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="323.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">IntervalParam</text>
+<text x="81" y="323.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">BlockMinutes</text>
+<rect x="29" y="313.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="47.5" y="323.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">15</text>
 <rect x="68" y="332" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="339.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">BlockMinutes</text>
+<text x="81" y="339.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Surcharge</text>
 <rect x="29" y="329.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="47.5" y="339.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">15</text>
+<text x="47.5" y="339.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">0.12</text>
 <rect x="68" y="348" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="355.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Surcharge</text>
+<text x="81" y="355.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Vat</text>
 <rect x="29" y="345.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="47.5" y="355.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">0.12</text>
+<text x="47.5" y="355.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">21</text>
 <rect x="68" y="364" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Vat</text>
+<text x="81" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">LookAhead</text>
 <rect x="29" y="361.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="47.5" y="371.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">21</text>
+<text x="47.5" y="371.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">3</text>
 <rect x="68" y="380" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">LookAhead</text>
+<text x="81" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">PctCheap</text>
 <rect x="29" y="377.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="47.5" y="387.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">3</text>
+<text x="47.5" y="387.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">25</text>
 <rect x="68" y="396" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="403.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">PctCheap</text>
+<text x="81" y="403.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">PctExpensive</text>
 <rect x="29" y="393.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="47.5" y="403.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">25</text>
-<rect x="68" y="412" width="8" height="8" fill="#5cb85c"/>
-<text x="81" y="419.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">PctExpensive</text>
-<rect x="29" y="409.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="47.5" y="419.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">75</text>
+<text x="47.5" y="403.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">75</text>
+<rect x="252" y="268" width="8" height="8" fill="#e0685f"/>
+<text x="247" y="275.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">PriceNow</text>
 <rect x="252" y="284" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="291.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">PriceNow</text>
+<text x="247" y="291.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">ThrCheap</text>
 <rect x="252" y="300" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="307.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">ThrCheap</text>
+<text x="247" y="307.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">ThrExpensive</text>
 <rect x="252" y="316" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="323.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">ThrExpensive</text>
+<text x="247" y="323.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">MaxAhead</text>
 <rect x="252" y="332" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="339.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">MaxAhead</text>
+<text x="247" y="339.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">MinAhead</text>
 <rect x="252" y="348" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="355.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">MinAhead</text>
+<text x="247" y="355.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">AvgPrice</text>
 <rect x="252" y="364" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">AvgPrice</text>
+<text x="247" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Rank</text>
 <rect x="252" y="380" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="387.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Rank</text>
+<text x="247" y="387.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">BlocksKnown</text>
 <rect x="252" y="396" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="403.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">BlocksKnown</text>
+<text x="247" y="403.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">StepMinutes</text>
 <rect x="252" y="412" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="419.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">StepMinutes</text>
+<text x="247" y="419.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">DataAge</text>
 <rect x="252" y="428" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="435.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">DataAge</text>
+<text x="247" y="435.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Heartbeat</text>
 <rect x="252" y="444" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="451.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Heartbeat</text>
-<rect x="252" y="460" width="8" height="8" fill="#e0685f"/>
-<text x="247" y="467.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Status</text>
+<text x="247" y="451.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Status</text>
 <rect x="356" y="80" width="184" height="102" fill="#fff" stroke="#52525b"/>
 <rect x="356.5" y="80.5" width="183" height="31" fill="#e5e7eb"/>
 <text x="363" y="94" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Cheap</text>
@@ -136,156 +137,168 @@
 <text x="531" y="411.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
 <rect x="536" y="420" width="8" height="8" fill="#e0685f"/>
 <text x="531" y="427.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
-<rect x="356" y="464" width="184" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="356" y="464" width="184" height="70" fill="#fff" stroke="#52525b"/>
 <rect x="356.5" y="464.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="363" y="478" font-size="11" font-weight="700" text-anchor="start" fill="#111827">HasSpread</text>
-<text x="363" y="491" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater [9020]</text>
+<text x="363" y="478" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Spread</text>
+<text x="363" y="491" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Subtraction [9036]</text>
 <rect x="352" y="500" width="8" height="8" fill="#5cb85c"/>
 <text x="365" y="507.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
 <rect x="352" y="516" width="8" height="8" fill="#5cb85c"/>
 <text x="365" y="523.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
 <rect x="536" y="500" width="8" height="8" fill="#e0685f"/>
 <text x="531" y="507.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="536" y="516" width="8" height="8" fill="#e0685f"/>
-<text x="531" y="523.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
-<rect x="536" y="532" width="8" height="8" fill="#e0685f"/>
-<text x="531" y="539.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
-<rect x="536" y="548" width="8" height="8" fill="#e0685f"/>
-<text x="531" y="555.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
-<rect x="356" y="592" width="184" height="86" fill="#fff" stroke="#52525b"/>
-<rect x="356.5" y="592.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="363" y="606" font-size="11" font-weight="700" text-anchor="start" fill="#111827">PriceAlive</text>
-<text x="363" y="619" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Watchdog [9031]</text>
+<rect x="356" y="560" width="184" height="86" fill="#fff" stroke="#52525b"/>
+<rect x="356.5" y="560.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="363" y="574" font-size="11" font-weight="700" text-anchor="start" fill="#111827">PriceAlive</text>
+<text x="363" y="587" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Watchdog [9031]</text>
+<rect x="352" y="596" width="8" height="8" fill="#5cb85c"/>
+<text x="365" y="603.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1 cycle, s</text>
+<rect x="313" y="593.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="331.5" y="603.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">9000</text>
+<rect x="352" y="612" width="8" height="8" fill="#5cb85c"/>
+<text x="365" y="619.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2 on</text>
+<rect x="313" y="609.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="331.5" y="619.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
 <rect x="352" y="628" width="8" height="8" fill="#5cb85c"/>
-<text x="365" y="635.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1 cycle, s</text>
-<rect x="313" y="625.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="331.5" y="635.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">2700</text>
-<rect x="352" y="644" width="8" height="8" fill="#5cb85c"/>
-<text x="365" y="651.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2 on</text>
-<rect x="313" y="641.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="331.5" y="651.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
-<rect x="352" y="660" width="8" height="8" fill="#5cb85c"/>
-<text x="365" y="667.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3 reset</text>
-<rect x="536" y="628" width="8" height="8" fill="#e0685f"/>
-<text x="531" y="635.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1 lost</text>
-<rect x="536" y="644" width="8" height="8" fill="#e0685f"/>
-<text x="531" y="651.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 alive</text>
-<rect x="606" y="184" width="184" height="102" fill="#fff" stroke="#52525b"/>
-<rect x="606.5" y="184.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="613" y="198" font-size="11" font-weight="700" text-anchor="start" fill="#111827">CheapOk</text>
-<text x="613" y="211" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
-<rect x="602" y="220" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="227.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
-<rect x="602" y="236" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="243.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
-<rect x="602" y="252" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="259.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
-<rect x="602" y="268" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="275.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
-<rect x="786" y="220" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="227.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="786" y="236" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="243.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
-<rect x="786" y="252" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="259.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
-<rect x="786" y="268" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="275.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
-<rect x="606" y="312" width="184" height="102" fill="#fff" stroke="#52525b"/>
-<rect x="606.5" y="312.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="613" y="326" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Preload</text>
-<text x="613" y="339" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
-<rect x="602" y="348" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="355.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
-<rect x="602" y="364" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
-<rect x="602" y="380" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
-<rect x="602" y="396" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="403.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
-<rect x="786" y="348" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="355.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="786" y="364" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
-<rect x="786" y="380" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="387.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
-<rect x="786" y="396" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="403.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
-<rect x="606" y="440" width="184" height="102" fill="#fff" stroke="#52525b"/>
-<rect x="606.5" y="440.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="613" y="454" font-size="11" font-weight="700" text-anchor="start" fill="#111827">ExpensiveOk</text>
-<text x="613" y="467" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
-<rect x="602" y="476" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="483.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
-<rect x="602" y="492" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="499.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
-<rect x="602" y="508" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="515.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
-<rect x="602" y="524" width="8" height="8" fill="#5cb85c"/>
-<text x="615" y="531.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
-<rect x="786" y="476" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="483.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="786" y="492" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="499.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
-<rect x="786" y="508" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="515.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
-<rect x="786" y="524" width="8" height="8" fill="#e0685f"/>
-<text x="781" y="531.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
-<rect x="874" y="288" width="184" height="70" fill="#fff" stroke="#52525b"/>
-<rect x="874.5" y="288.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="881" y="302" font-size="11" font-weight="700" text-anchor="start" fill="#111827">OnePlusPreload</text>
-<text x="881" y="315" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Addition [9035]</text>
-<rect x="870" y="324" width="8" height="8" fill="#5cb85c"/>
-<text x="883" y="331.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
-<rect x="831" y="321.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="849.5" y="331.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
-<rect x="870" y="340" width="8" height="8" fill="#5cb85c"/>
-<text x="883" y="347.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
-<rect x="1054" y="324" width="8" height="8" fill="#e0685f"/>
-<text x="1049" y="331.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="874" y="384" width="184" height="70" fill="#fff" stroke="#52525b"/>
-<rect x="874.5" y="384.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="881" y="398" font-size="11" font-weight="700" text-anchor="start" fill="#111827">CheapMinusExpensive</text>
-<text x="881" y="411" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Subtraction [9036]</text>
-<rect x="870" y="420" width="8" height="8" fill="#5cb85c"/>
-<text x="883" y="427.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
-<rect x="870" y="436" width="8" height="8" fill="#5cb85c"/>
-<text x="883" y="443.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
-<rect x="1054" y="420" width="8" height="8" fill="#e0685f"/>
-<text x="1049" y="427.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="1100" y="328" width="184" height="70" fill="#fff" stroke="#52525b"/>
-<rect x="1100.5" y="328.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="1107" y="342" font-size="11" font-weight="700" text-anchor="start" fill="#111827">LevelRaw</text>
-<text x="1107" y="355" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Addition [9035]</text>
-<rect x="1096" y="364" width="8" height="8" fill="#5cb85c"/>
-<text x="1109" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
-<rect x="1096" y="380" width="8" height="8" fill="#5cb85c"/>
-<text x="1109" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
-<rect x="1280" y="364" width="8" height="8" fill="#e0685f"/>
-<text x="1275" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="1352" y="320" width="184" height="86" fill="#fff" stroke="#52525b"/>
-<rect x="1352.5" y="320.5" width="183" height="31" fill="#e5e7eb"/>
-<text x="1359" y="334" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Settle</text>
-<text x="1359" y="347" font-size="10" font-weight="400" text-anchor="start" fill="#374151">On and off delay [9017]</text>
-<rect x="1348" y="356" width="8" height="8" fill="#5cb85c"/>
-<text x="1361" y="363.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1 on, s</text>
-<rect x="1309" y="353.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="1327.5" y="363.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
-<rect x="1348" y="372" width="8" height="8" fill="#5cb85c"/>
-<text x="1361" y="379.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2 off, s</text>
-<rect x="1309" y="369.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
-<text x="1327.5" y="379.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
-<rect x="1348" y="388" width="8" height="8" fill="#5cb85c"/>
-<text x="1361" y="395.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3 signal</text>
-<rect x="1532" y="356" width="8" height="8" fill="#e0685f"/>
-<text x="1527" y="363.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
-<rect x="1532" y="372" width="8" height="8" fill="#e0685f"/>
-<text x="1527" y="379.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
-<rect x="1586" y="324" width="184" height="74" fill="#fff" stroke="#52525b"/>
-<rect x="1586.5" y="324.5" width="183" height="19" fill="#3a6ea5"/>
-<text x="1593" y="338" font-size="11" font-weight="700" text-anchor="start" fill="#fff">Connector out</text>
-<rect x="1582" y="348" width="8" height="8" fill="#5cb85c"/>
-<text x="1595" y="355.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PriceLevelFast</text>
-<rect x="1582" y="364" width="8" height="8" fill="#5cb85c"/>
-<text x="1595" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PriceNowFast</text>
-<rect x="1582" y="380" width="8" height="8" fill="#5cb85c"/>
-<text x="1595" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PriceAliveFast</text></svg>
+<text x="365" y="635.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3 reset</text>
+<rect x="536" y="596" width="8" height="8" fill="#e0685f"/>
+<text x="531" y="603.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1 lost</text>
+<rect x="536" y="612" width="8" height="8" fill="#e0685f"/>
+<text x="531" y="619.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 alive</text>
+<rect x="640" y="296" width="184" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="640.5" y="296.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="647" y="310" font-size="11" font-weight="700" text-anchor="start" fill="#111827">HasSpread</text>
+<text x="647" y="323" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater [9020]</text>
+<rect x="636" y="332" width="8" height="8" fill="#5cb85c"/>
+<text x="649" y="339.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="636" y="348" width="8" height="8" fill="#5cb85c"/>
+<text x="649" y="355.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="597" y="345.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="615.5" y="355.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">0.03</text>
+<rect x="820" y="332" width="8" height="8" fill="#e0685f"/>
+<text x="815" y="339.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="820" y="348" width="8" height="8" fill="#e0685f"/>
+<text x="815" y="355.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="820" y="364" width="8" height="8" fill="#e0685f"/>
+<text x="815" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="820" y="380" width="8" height="8" fill="#e0685f"/>
+<text x="815" y="387.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="890" y="176" width="184" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="890.5" y="176.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="897" y="190" font-size="11" font-weight="700" text-anchor="start" fill="#111827">CheapOk</text>
+<text x="897" y="203" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
+<rect x="886" y="212" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="219.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="886" y="228" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="235.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="886" y="244" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="251.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
+<rect x="886" y="260" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="267.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
+<rect x="1070" y="212" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="219.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1070" y="228" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="235.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="1070" y="244" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="251.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="1070" y="260" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="267.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="890" y="304" width="184" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="890.5" y="304.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="897" y="318" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Preload</text>
+<text x="897" y="331" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
+<rect x="886" y="340" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="347.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="886" y="356" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="363.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="886" y="372" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="379.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
+<rect x="886" y="388" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="395.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
+<rect x="1070" y="340" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="347.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1070" y="356" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="363.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="1070" y="372" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="379.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="1070" y="388" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="395.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="890" y="432" width="184" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="890.5" y="432.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="897" y="446" font-size="11" font-weight="700" text-anchor="start" fill="#111827">ExpensiveOk</text>
+<text x="897" y="459" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
+<rect x="886" y="468" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="475.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="886" y="484" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="491.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="886" y="500" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="507.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
+<rect x="886" y="516" width="8" height="8" fill="#5cb85c"/>
+<text x="899" y="523.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
+<rect x="1070" y="468" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="475.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1070" y="484" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="491.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="1070" y="500" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="507.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="1070" y="516" width="8" height="8" fill="#e0685f"/>
+<text x="1065" y="523.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="1158" y="264" width="184" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="1158.5" y="264.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="1165" y="278" font-size="11" font-weight="700" text-anchor="start" fill="#111827">OnePlusPreload</text>
+<text x="1165" y="291" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Addition [9035]</text>
+<rect x="1154" y="300" width="8" height="8" fill="#5cb85c"/>
+<text x="1167" y="307.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="1115" y="297.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="1133.5" y="307.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
+<rect x="1154" y="316" width="8" height="8" fill="#5cb85c"/>
+<text x="1167" y="323.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="1338" y="300" width="8" height="8" fill="#e0685f"/>
+<text x="1333" y="307.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1158" y="360" width="184" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="1158.5" y="360.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="1165" y="374" font-size="11" font-weight="700" text-anchor="start" fill="#111827">CheapMinusExpensive</text>
+<text x="1165" y="387" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Subtraction [9036]</text>
+<rect x="1154" y="396" width="8" height="8" fill="#5cb85c"/>
+<text x="1167" y="403.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="1154" y="412" width="8" height="8" fill="#5cb85c"/>
+<text x="1167" y="419.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="1338" y="396" width="8" height="8" fill="#e0685f"/>
+<text x="1333" y="403.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1384" y="320" width="184" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="1384.5" y="320.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="1391" y="334" font-size="11" font-weight="700" text-anchor="start" fill="#111827">LevelRaw</text>
+<text x="1391" y="347" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Addition [9035]</text>
+<rect x="1380" y="356" width="8" height="8" fill="#5cb85c"/>
+<text x="1393" y="363.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="1380" y="372" width="8" height="8" fill="#5cb85c"/>
+<text x="1393" y="379.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="1564" y="356" width="8" height="8" fill="#e0685f"/>
+<text x="1559" y="363.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1636" y="312" width="184" height="86" fill="#fff" stroke="#52525b"/>
+<rect x="1636.5" y="312.5" width="183" height="31" fill="#e5e7eb"/>
+<text x="1643" y="326" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Settle</text>
+<text x="1643" y="339" font-size="10" font-weight="400" text-anchor="start" fill="#374151">On and off delay [9017]</text>
+<rect x="1632" y="348" width="8" height="8" fill="#5cb85c"/>
+<text x="1645" y="355.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1 on, s</text>
+<rect x="1593" y="345.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="1611.5" y="355.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
+<rect x="1632" y="364" width="8" height="8" fill="#5cb85c"/>
+<text x="1645" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2 off, s</text>
+<rect x="1593" y="361.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="1611.5" y="371.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
+<rect x="1632" y="380" width="8" height="8" fill="#5cb85c"/>
+<text x="1645" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3 signal</text>
+<rect x="1816" y="348" width="8" height="8" fill="#e0685f"/>
+<text x="1811" y="355.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1816" y="364" width="8" height="8" fill="#e0685f"/>
+<text x="1811" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="1870" y="316" width="184" height="74" fill="#fff" stroke="#52525b"/>
+<rect x="1870.5" y="316.5" width="183" height="19" fill="#3a6ea5"/>
+<text x="1877" y="330" font-size="11" font-weight="700" text-anchor="start" fill="#fff">Connector out</text>
+<rect x="1866" y="340" width="8" height="8" fill="#5cb85c"/>
+<text x="1879" y="347.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PriceLevelFast</text>
+<rect x="1866" y="356" width="8" height="8" fill="#5cb85c"/>
+<text x="1879" y="363.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PriceNowFast</text>
+<rect x="1866" y="372" width="8" height="8" fill="#5cb85c"/>
+<text x="1879" y="379.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PriceAliveFast</text></svg>

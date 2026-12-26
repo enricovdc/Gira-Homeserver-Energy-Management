@@ -30,6 +30,10 @@ Also guard each transformer on its own current. The site total says nothing
 about one overloaded transformer. Feed each of those shed levels only to the loads on that
 transformer.
 
+Worksheet 9 uses `CON_GridAlive` from worksheet 3. A site without a P1 meter does
+not have that sheet: put a watchdog on the heartbeat of every 20505 copy and
+combine them with an AND.
+
 ## Open design point in 20504
 
 The draft calculates its level from a projection: energy used so far, plus the

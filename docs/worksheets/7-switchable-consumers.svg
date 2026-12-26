@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 749" width="984" height="749" role="img" aria-label="Worksheet 7 - Switchable consumers" font-family="Inter,Segoe UI,Tahoma,Arial,sans-serif"><rect width="984" height="749" fill="#fff"/><rect x=".5" y=".5" width="983" height="748" fill="none" stroke="#cbd5e1"/>
 <rect x="1" y="1" width="982" height="44" fill="#f1f5f9"/>
 <text x="24" y="20" font-size="14" font-weight="700" text-anchor="start" fill="#0f172a">Worksheet 7 - Switchable consumers</text>
-<text x="24" y="37" font-size="11" font-weight="400" text-anchor="start" fill="#475569">The template, drawn twice: price check, load check and one AND. Only the two yellow constants differ per consumer.</text>
+<text x="24" y="37" font-size="11" font-weight="400" text-anchor="start" fill="#475569">The template, drawn twice: price check, load check and one AND. The pool only belongs here when it is heated with electricity.</text>
 <path d="M224 120L312 120 M196 336L224 336 M224 120L224 336" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
 <path d="M232 136L312 136 M196 352L232 352 M232 136L232 352" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
 <path d="M256 248L312 248 M256 504L312 504 M196 384L256 384 M256 248L256 504" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>

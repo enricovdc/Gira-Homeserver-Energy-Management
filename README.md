@@ -37,6 +37,9 @@ One kilowatt that runs all year uses 8,760 kWh. At 0.25 euro per kWh that is
 about 2,200 euro. Finding such a load in step 2 is worth far more than
 anything the logic does.
 
+Use the price of your last kilowatt hour, not the average on your bill: energy
+tax has bands, and fixed costs do not change with consumption.
+
 Price control on a domestic heat pump is modest. Shifting 200 kWh in a winter
 month at a 6 cent price difference saves 12 euro, before the extra losses of
 storing heat at a higher temperature. Replace these example figures with your

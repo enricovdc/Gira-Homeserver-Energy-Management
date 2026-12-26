@@ -4,11 +4,14 @@ Build in this order. Each phase answers a question the next one depends on.
 
 ## Phase 1: Measure
 
-**Build:** worksheets 1, 2, 3, 4 and 8. Leave 5, 6 and 7 deactivated. Nothing is
-steered yet.
+**Build:** worksheets 1, 3 and 8. Nothing is steered yet. Add worksheet 2 when a
+load needs quarter hour blocks, and worksheet 4 only when the worst phase
+turns out to come close to the fuse. In worksheet 8, use `CON_PriceNowSlow`
+everywhere as long as worksheet 2 does not exist. Without worksheet 4,
+set `CON_LoadLevel` to a fixed 0 on the sheets that ask for it.
 **Duration:** at least two weeks, including cold days if a heat pump is involved.
 
-Log `CON_PriceLevelSlow`, `CON_WorstPhase`, `CON_ShedLevel`, the power of every
+Log `CON_PriceLevelSlow`, `CON_WorstPhase`, the power of every
 metered load, and the tank and buffer temperatures. Then answer:
 
 | Question | Sets |
@@ -18,6 +21,16 @@ metered load, and the tank and buffer temperatures. Then answer:
 | What is the largest single load per phase? | the release threshold in worksheet 4 |
 | How long does the buffer last after the compressor stops? | `LookAhead` |
 | What does the COP lose at a 5 K higher temperature? | whether preloading pays |
+
+Calculate what steering can bring before you build the rest:
+
+```
+saving per year = kWh you can shift x price difference x share settled per block
+```
+
+If that is a few tens of euros, stop after phase 2. Also check whether the heat
+pump, its gateway or the charger already has price control of its own. Then use
+that and leave the matching worksheet out.
 
 Write down the `Ratio` per load. This is your baseline, and it is usually close
 to 1.00.
@@ -39,6 +52,7 @@ Activate worksheet 7 for a load where a mistake does no damage. Check these case
 - switch the wish off by hand: it stays off the next morning
 - leave the wish on overnight: it comes back by itself
 - unplug the meter: `CON_ShedLevel` goes to 0 within a minute
+- restart the HomeServer while the load should be off: it stays off
 - block internet access and restart: `CON_PriceLevelSlow` goes to or stays at 1
   once the stored prices have run out
 

@@ -6,9 +6,12 @@ def percentile(v, p):
     return o[i] + (o[j] - o[i]) * (x - i)
 
 
+MIN_SPREAD = 0.03      # euro/kWh, the constant on HasSpread
+
+
 def price_level(now, cheap, exp, max_ahead, alive=True):
     """Worksheets 1 and 2: 1 + preload + cheap - expensive."""
-    ok = alive and exp > cheap
+    ok = alive and exp - cheap > MIN_SPREAD
     c, e, a = now <= cheap and ok, now >= exp and ok, max_ahead >= exp
     return 1 + int(c and a) + int(c) - int(e)
 

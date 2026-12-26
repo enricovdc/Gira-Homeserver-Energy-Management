@@ -28,8 +28,20 @@ both.
 
 **Give a watchdog more than two heartbeats.** The heartbeat alternates between
 0 and 1 and only the 1 restarts block 9031. With 60 minute blocks, a restart
-comes every two hours. Hence 9000 seconds for 60 minute blocks and 2700 for
-15 minute blocks.
+comes every two hours. Hence 9000 seconds. Use the same value for 15 minute blocks: a
+source that turns out to be hourly makes the module fall back to 60 minute
+blocks, and 2700 seconds would then report a failure most of the time.
+
+**Test block 9017 with a value other than 0 and 1.** Gira's description calls
+its output a 1 bit value, but also says the input value passes unchanged.
+Worksheets 1 and 2 send a level from 0 to 3 through it. Put a 3 on the input
+and check that a 3 comes out. If not, leave `Settle` out and connect `LevelRaw`
+directly. Never put a temperature through a delay you have not tested.
+
+**Check every AND after a restart.** Inputs of an AND start at 1 and
+`A3 (sbc)` does not send at a restart. An input that should be 0 can therefore
+stay 1 until its source changes. Restart the HomeServer while the condition is
+false and check that the load stays off.
 
 ## 1 and 2: Price level
 
@@ -48,8 +60,9 @@ comes every two hours. Hence 9000 seconds for 60 minute blocks and 2700 for
 
 **Why `HasSpread`.** Without valid data, module 20501 sets all prices to 0. A
 comparator would read that as very cheap. `HasSpread` requires the expensive
-threshold to be above the cheap one, so zeros and completely flat days both give
-level 1 immediately. The watchdog covers the other case, a module that has
+threshold to be at least 3 cents above the cheap one, so zeros and nearly flat
+days both give level 1 immediately. Shifting a load for less than its extra
+losses costs money; set the 0.03 to your own break-even. The watchdog covers the other case, a module that has
 stopped and leaves its last values standing.
 
 **Why `Settle`.** The comparators do not switch at the same instant. A one
@@ -57,11 +70,13 @@ second delay passes on only the final result.
 
 **Why two copies.** A quarter hour is too short for a compressor, an hour is
 coarse for a pump. [Worksheet 2](worksheets/2-price-level-fast.svg) is
-identical, with 15 minute blocks, 3 hours of look ahead and a 2700 second
-watchdog.
+identical, with 15 minute blocks and 3 hours of look ahead. Check the output
+`StepMinutes` first: at 60 the source is hourly and this copy adds nothing.
+Skip worksheet 2 when no load uses it.
 
 Set `Surcharge` to your own energy tax plus supplier fee, excluding VAT. The
-0.12 in the drawing is only an example.
+0.12 in the drawing is only an example. Energy tax has bands: use the rate of
+the band in which your last kilowatt hour of the year falls.
 
 ## 3: Grid budget
 
@@ -121,6 +136,9 @@ does not stop a running compressor.
 monitoring gateway or the machine's own dynamic control may write the same
 value. Two writers give a setpoint that nobody can explain.
 
+The clamp is the last block before the output, so nothing can change the value
+after it. An intermediate value during a level change stays within the limits.
+
 `NoResponse` reports a preload during which the compressor stays idle for
 20 minutes. That can be normal when the tank is already warm. If it happens
 every time, the machine is ignoring the setpoint.
@@ -152,8 +170,11 @@ The template is a price check, a load check and one AND.
 |---|---|---|---|
 | Fountains | 0, always | 1 | daylight and somebody home |
 | Charger | 2 | 2 | see below |
-| Pool heating | 2 | 3 | cover closed |
+| Pool heating, electric | 2 | 3 | cover closed |
 | Heat pump | worksheet 5 | 4 | |
+
+A pool heated with gas does not belong on this sheet. The electricity price says
+nothing about its cost; a cover, a lower temperature or another heat source does.
 
 A load with priority 2 stops as soon as `LoadLevel` reaches 2. The wish itself
 is never changed: a fountain switched off by hand stays off in the morning, and
@@ -186,8 +207,13 @@ flat load would have paid. `AvgPrice` looks 24 hours ahead. In a simulation with
 rising prices, a perfectly flat load then scored 0.981 instead of 1.000: a
 saving that does not exist.
 
-Do not use a period with missing prices. During an outage `PriceNow` is 0, so
-that energy is counted as free.
+**Why `PowerIfAlive`.** The P1 module holds its last value when the meter is
+lost. Without this block, the cost meter would keep counting that value for as
+long as the outage lasts. Do the same for every other meter that has a
+watchdog.
+
+From version 1.1, module 20503 counts nothing while there is no price. In
+version 1.0 that energy was counted as free.
 
 ## 9: Load level
 

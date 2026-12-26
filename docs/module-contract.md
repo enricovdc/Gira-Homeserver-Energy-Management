@@ -12,7 +12,8 @@ worksheet, where it can be seen and changed without Python.
    State the interval, so the watchdog can be set to more than two of them.
 3. **Describe what the outputs do on failure.** 20501 sets prices to 0, because
    old prices would steer loads to the wrong hours. 20502 holds its last
-   values, because 0 A would look like a completely free connection.
+   values, because 0 A would look like a completely free connection. An answer
+   without usable figures is a failure too, not a zero.
 4. **Never block the logic engine.** Network work runs in its own thread with a
    timeout. Results return through `run_in_context`.
 5. **Use English names,** and start each label with its identifier:

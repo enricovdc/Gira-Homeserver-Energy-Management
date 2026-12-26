@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 343" width="1248" height="343" role="img" aria-label="Worksheet 3 - Grid budget" font-family="Inter,Segoe UI,Tahoma,Arial,sans-serif"><rect width="1248" height="343" fill="#fff"/><rect x=".5" y=".5" width="1247" height="342" fill="none" stroke="#cbd5e1"/>
+<rect x="1" y="1" width="1246" height="44" fill="#f1f5f9"/>
+<text x="24" y="20" font-size="14" font-weight="700" text-anchor="start" fill="#0f172a">Worksheet 3 - Grid budget</text>
+<text x="24" y="37" font-size="11" font-weight="400" text-anchor="start" fill="#475569">Amperes left on the most loaded phase. Limit (22) is an example for a 3x25 A connection.</text>
+<path d="M288 120L344 120 M244 112L288 112 M288 112L288 120" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M264 136L344 136 M244 128L264 128 M264 128L264 136" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M272 248L344 248 M244 240L272 240 M272 240L272 248" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M528 176L574 176 M516 120L528 120 M528 120L528 176" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M536 192L574 192 M280 284L536 284 M244 144L280 144 M536 192L536 284 M280 144L280 284" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M758 200L814 200 M1006 160L1052 160 M758 293L1006 293 M746 176L758 176 M758 176L758 293 M1006 160L1006 293" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="758" cy="200" r="2.6" fill="#64748b"/>
+<path d="M998 144L1052 144 M986 184L998 184 M998 144L998 184" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1014 176L1052 176 M256 302L1014 302 M244 208L256 208 M1014 176L1014 302 M256 208L256 302" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1022 192L1052 192 M544 311L1022 311 M516 232L544 232 M1022 192L1022 311 M544 232L544 311" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1030 208L1052 208 M552 320L1030 320 M516 216L552 216 M1030 208L1030 320 M552 216L552 320" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<rect x="72" y="72" width="172" height="198" fill="#fff" stroke="#52525b"/>
+<rect x="72.5" y="72.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="79" y="86" font-size="11" font-weight="700" text-anchor="start" fill="#111827">P1Meter</text>
+<text x="79" y="99" font-size="10" font-weight="400" text-anchor="start" fill="#374151">P1 live meter [20502]</text>
+<rect x="68" y="108" width="8" height="8" fill="#5cb85c"/>
+<text x="81" y="115.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Trigger</text>
+<rect x="68" y="124" width="8" height="8" fill="#5cb85c"/>
+<text x="81" y="131.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">Url</text>
+<rect x="68" y="140" width="8" height="8" fill="#5cb85c"/>
+<text x="81" y="147.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">PollSeconds</text>
+<rect x="29" y="137.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="47.5" y="147.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">2</text>
+<rect x="68" y="156" width="8" height="8" fill="#5cb85c"/>
+<text x="81" y="163.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">NominalVoltage</text>
+<rect x="29" y="153.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="47.5" y="163.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">230</text>
+<rect x="240" y="108" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="115.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">CurrentL1</text>
+<rect x="240" y="124" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="131.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">CurrentL2</text>
+<rect x="240" y="140" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="147.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">CurrentL3</text>
+<rect x="240" y="156" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="163.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">PowerL1</text>
+<rect x="240" y="172" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="179.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">PowerL2</text>
+<rect x="240" y="188" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="195.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">PowerL3</text>
+<rect x="240" y="204" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="211.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">PowerTotal</text>
+<rect x="240" y="220" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="227.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">MonthlyPeak</text>
+<rect x="240" y="236" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="243.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Heartbeat</text>
+<rect x="240" y="252" width="8" height="8" fill="#e0685f"/>
+<text x="235" y="259.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">Status</text>
+<rect x="344" y="80" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="344.5" y="80.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="351" y="94" font-size="11" font-weight="700" text-anchor="start" fill="#111827">MaxL1L2</text>
+<text x="351" y="107" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Maximum, comparing [9055]</text>
+<rect x="340" y="116" width="8" height="8" fill="#5cb85c"/>
+<text x="353" y="123.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="340" y="132" width="8" height="8" fill="#5cb85c"/>
+<text x="353" y="139.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="512" y="116" width="8" height="8" fill="#e0685f"/>
+<text x="507" y="123.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="344" y="176" width="172" height="86" fill="#fff" stroke="#52525b"/>
+<rect x="344.5" y="176.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="351" y="190" font-size="11" font-weight="700" text-anchor="start" fill="#111827">GridAlive</text>
+<text x="351" y="203" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Watchdog [9031]</text>
+<rect x="340" y="212" width="8" height="8" fill="#5cb85c"/>
+<text x="353" y="219.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1 cycle, s</text>
+<rect x="301" y="209.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="319.5" y="219.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">30</text>
+<rect x="340" y="228" width="8" height="8" fill="#5cb85c"/>
+<text x="353" y="235.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2 on</text>
+<rect x="301" y="225.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="319.5" y="235.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
+<rect x="340" y="244" width="8" height="8" fill="#5cb85c"/>
+<text x="353" y="251.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3 reset</text>
+<rect x="512" y="212" width="8" height="8" fill="#e0685f"/>
+<text x="507" y="219.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1 lost</text>
+<rect x="512" y="228" width="8" height="8" fill="#e0685f"/>
+<text x="507" y="235.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 alive</text>
+<rect x="574" y="136" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="574.5" y="136.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="581" y="150" font-size="11" font-weight="700" text-anchor="start" fill="#111827">WorstPhase</text>
+<text x="581" y="163" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Maximum, comparing [9055]</text>
+<rect x="570" y="172" width="8" height="8" fill="#5cb85c"/>
+<text x="583" y="179.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="570" y="188" width="8" height="8" fill="#5cb85c"/>
+<text x="583" y="195.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="742" y="172" width="8" height="8" fill="#e0685f"/>
+<text x="737" y="179.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="814" y="144" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="814.5" y="144.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="821" y="158" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Headroom</text>
+<text x="821" y="171" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Subtraction [9036]</text>
+<rect x="810" y="180" width="8" height="8" fill="#5cb85c"/>
+<text x="823" y="187.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="771" y="177.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="789.5" y="187.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">22</text>
+<rect x="810" y="196" width="8" height="8" fill="#5cb85c"/>
+<text x="823" y="203.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="982" y="180" width="8" height="8" fill="#e0685f"/>
+<text x="977" y="187.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1052" y="116" width="172" height="106" fill="#fff" stroke="#52525b"/>
+<rect x="1052.5" y="116.5" width="171" height="19" fill="#3a6ea5"/>
+<text x="1059" y="130" font-size="11" font-weight="700" text-anchor="start" fill="#fff">Connector out</text>
+<rect x="1048" y="140" width="8" height="8" fill="#5cb85c"/>
+<text x="1061" y="147.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_Headroom</text>
+<rect x="1048" y="156" width="8" height="8" fill="#5cb85c"/>
+<text x="1061" y="163.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_WorstPhase</text>
+<rect x="1048" y="172" width="8" height="8" fill="#5cb85c"/>
+<text x="1061" y="179.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_PowerTotal</text>
+<rect x="1048" y="188" width="8" height="8" fill="#5cb85c"/>
+<text x="1061" y="195.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_GridAlive</text>
+<rect x="1048" y="204" width="8" height="8" fill="#5cb85c"/>
+<text x="1061" y="211.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_GridLost</text></svg>

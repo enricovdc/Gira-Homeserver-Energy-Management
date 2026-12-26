@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Shed level behaviour" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif"><rect width="1200" height="520" fill="#fff"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#64748b"/></marker></defs>
+<text x="30" y="36" font-size="20" font-weight="700" text-anchor="start" fill="#0f172a">Shed level: quick to act, slow to release</text>
+<text x="30" y="58" font-size="13" font-weight="400" text-anchor="start" fill="#475569">Simulated 3x25 A connection, limit 22 A. Loads: fountains 2 A (priority 1), pool heater 4 A (2), tub heater 4 A (3).</text>
+<rect x="80" y="150" width="1080" height="36" rx="0" fill="#f1f5f9" stroke="none" />
+<text x="1152" y="173.4" font-size="12" font-weight="400" text-anchor="end" fill="#475569">dead band: level stays put</text>
+<text x="70" y="334" font-size="12" font-weight="400" text-anchor="end" fill="#475569">0 A</text>
+<path d="M80 330H1160" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="244" font-size="12" font-weight="400" text-anchor="end" fill="#475569">10 A</text>
+<path d="M80 240H1160" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="154" font-size="12" font-weight="400" text-anchor="end" fill="#475569">20 A</text>
+<path d="M80 150H1160" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<path d="M80 132H1160" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="1152" y="126" font-size="12" font-weight="700" text-anchor="end" fill="#b91c1c">limit 22 A</text>
+<path d="M80.0 195.0H129.1V105.0H137.3V123.0H145.5V159.0H570.9V249.0H718.2V213.0H865.5V195.0H1160.0" fill="none" stroke="#0369a1" stroke-width="2.4"/>
+<text x="350" y="177" font-size="12.5" font-weight="700" text-anchor="start" fill="#0369a1">current on the worst phase</text>
+<path d="M80 455H1160" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="459" font-size="12" font-weight="400" text-anchor="end" fill="#475569">0</text>
+<path d="M80 431H1160" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="435" font-size="12" font-weight="400" text-anchor="end" fill="#475569">1</text>
+<path d="M80 407H1160" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="411" font-size="12" font-weight="400" text-anchor="end" fill="#475569">2</text>
+<path d="M80.0 455.0H136.5V431.0H144.6V407.0H717.4V431.0H864.6V455.0H1160.0" fill="none" stroke="#0f172a" stroke-width="2.6"/>
+<text x="88" y="399" font-size="12.5" font-weight="700" text-anchor="start" fill="#0f172a">ShedLevel</text>
+<text x="155.091" y="434" font-size="12" font-weight="400" text-anchor="start" fill="#475569">+1 per 10 s</text>
+<text x="726.364" y="423" font-size="12" font-weight="400" text-anchor="start" fill="#475569">-1 per 180 s</text>
+<text x="80" y="476" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">0 min</text>
+<text x="276.364" y="476" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">4 min</text>
+<text x="472.727" y="476" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">8 min</text>
+<text x="669.091" y="476" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">12 min</text>
+<text x="865.455" y="476" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">16 min</text>
+<text x="1061.82" y="476" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">20 min</text>
+<text x="80" y="504" font-size="13" font-weight="600" text-anchor="start" fill="#0f172a">The release threshold (6 A here) must be at least 2 A plus the largest single load, or that load keeps switching on and off.</text></svg>

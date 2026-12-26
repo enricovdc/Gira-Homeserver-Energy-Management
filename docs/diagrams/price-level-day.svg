@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 500" width="1290" height="500" role="img" aria-label="Price level over one day" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif"><rect width="1290" height="500" fill="#fff"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#64748b"/></marker></defs>
+<text x="30" y="36" font-size="20" font-weight="700" text-anchor="start" fill="#0f172a">Price level over one example day</text>
+<text x="30" y="58" font-size="13" font-weight="400" text-anchor="start" fill="#475569">All in price per hour, invented figures, axis starts at 0.18. Thresholds are recalculated every block over the coming 24 hours.</text>
+<path d="M80 349.0H1172.0" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="353" font-size="12" font-weight="400" text-anchor="end" fill="#475569">0.20</text>
+<path d="M80 271.5H1172.0" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="275.5" font-size="12" font-weight="400" text-anchor="end" fill="#475569">0.25</text>
+<path d="M80 194.0H1172.0" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="198" font-size="12" font-weight="400" text-anchor="end" fill="#475569">0.30</text>
+<path d="M80 116.5H1172.0" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="120.5" font-size="12" font-weight="400" text-anchor="end" fill="#475569">0.35</text>
+<rect x="82" y="293.2" width="41.5" height="86.8" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="102.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">00</text>
+<rect x="127.5" y="305.6" width="41.5" height="74.4" rx="0" fill="#86d19b" stroke="none" />
+<text x="148.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">01</text>
+<rect x="173" y="314.9" width="41.5" height="65.1" rx="0" fill="#15803d" stroke="none" />
+<text x="193.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">02</text>
+<rect x="218.5" y="318" width="41.5" height="62" rx="0" fill="#15803d" stroke="none" />
+<text x="239.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">03</text>
+<rect x="264" y="316.45" width="41.5" height="63.55" rx="0" fill="#15803d" stroke="none" />
+<text x="284.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">04</text>
+<rect x="309.5" y="302.5" width="41.5" height="77.5" rx="0" fill="#15803d" stroke="none" />
+<text x="330.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">05</text>
+<rect x="355" y="252.9" width="41.5" height="127.1" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="375.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">06</text>
+<rect x="400.5" y="175.4" width="41.5" height="204.6" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="421.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">07</text>
+<rect x="446" y="141.3" width="41.5" height="238.7" rx="0" fill="#334155" stroke="none" />
+<text x="466.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">08</text>
+<rect x="491.5" y="166.1" width="41.5" height="213.9" rx="0" fill="#334155" stroke="none" />
+<text x="512.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">09</text>
+<rect x="537" y="215.7" width="41.5" height="164.3" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="557.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">10</text>
+<rect x="582.5" y="252.9" width="41.5" height="127.1" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="603.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">11</text>
+<rect x="628" y="277.7" width="41.5" height="102.3" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="648.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">12</text>
+<rect x="673.5" y="293.2" width="41.5" height="86.8" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="694.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">13</text>
+<rect x="719" y="296.3" width="41.5" height="83.7" rx="0" fill="#15803d" stroke="none" />
+<text x="739.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">14</text>
+<rect x="764.5" y="277.7" width="41.5" height="102.3" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="785.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">15</text>
+<rect x="810" y="237.4" width="41.5" height="142.6" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="830.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">16</text>
+<rect x="855.5" y="166.1" width="41.5" height="213.9" rx="0" fill="#334155" stroke="none" />
+<text x="876.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">17</text>
+<rect x="901" y="113.4" width="41.5" height="266.6" rx="0" fill="#334155" stroke="none" />
+<text x="921.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">18</text>
+<rect x="946.5" y="122.7" width="41.5" height="257.3" rx="0" fill="#334155" stroke="none" />
+<text x="967.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">19</text>
+<rect x="992" y="169.2" width="41.5" height="210.8" rx="0" fill="#334155" stroke="none" />
+<text x="1012.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">20</text>
+<rect x="1037.5" y="215.7" width="41.5" height="164.3" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="1058.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">21</text>
+<rect x="1083" y="252.9" width="41.5" height="127.1" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="1103.75" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">22</text>
+<rect x="1128.5" y="277.7" width="41.5" height="102.3" rx="0" fill="#cbd5e1" stroke="none" />
+<text x="1149.25" y="398" font-size="12" font-weight="400" text-anchor="middle" fill="#475569">23</text>
+<path d="M80 380H1172.0" fill="none" stroke="#64748b" stroke-width="1"/>
+<path d="M80 293.975H1172.0" fill="none" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="1180" y="297.975" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">ThrCheap</text>
+<path d="M80 173.85H1172.0" fill="none" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="1180" y="177.85" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">ThrExpensive</text>
+<text x="102.75" y="287.2" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="148.25" y="299.6" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">2</text>
+<text x="193.75" y="308.9" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">3</text>
+<text x="239.25" y="312" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">3</text>
+<text x="284.75" y="310.45" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">3</text>
+<text x="330.25" y="296.5" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">3</text>
+<text x="375.75" y="246.9" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="421.25" y="169.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="466.75" y="135.3" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+<text x="512.25" y="160.1" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+<text x="557.75" y="209.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="603.25" y="246.9" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="648.75" y="271.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="694.25" y="287.2" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="739.75" y="290.3" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">3</text>
+<text x="785.25" y="271.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="830.75" y="231.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="876.25" y="160.1" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+<text x="921.75" y="107.4" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+<text x="967.25" y="116.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+<text x="1012.75" y="163.2" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">0</text>
+<text x="1058.25" y="209.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="1103.75" y="246.9" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<text x="1149.25" y="271.7" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+<rect x="80" y="428" width="16" height="16" rx="0" fill="#15803d" stroke="#64748b" />
+<text x="104" y="441" font-size="13" font-weight="400" text-anchor="start" fill="#0f172a">3  cheap, expensive block follows: load up</text>
+<rect x="420" y="428" width="16" height="16" rx="0" fill="#86d19b" stroke="#64748b" />
+<text x="444" y="441" font-size="13" font-weight="400" text-anchor="start" fill="#0f172a">2  cheap: run freely</text>
+<rect x="640" y="428" width="16" height="16" rx="0" fill="#cbd5e1" stroke="#64748b" />
+<text x="664" y="441" font-size="13" font-weight="400" text-anchor="start" fill="#0f172a">1  normal: do nothing</text>
+<rect x="870" y="428" width="16" height="16" rx="0" fill="#334155" stroke="#64748b" />
+<text x="894" y="441" font-size="13" font-weight="400" text-anchor="start" fill="#0f172a">0  expensive: hold back</text>
+<text x="80" y="478" font-size="13" font-weight="600" text-anchor="start" fill="#0f172a">Night hours far ahead of the morning peak score 2, the last cheap hours before it score 3. That is where preloading starts.</text></svg>

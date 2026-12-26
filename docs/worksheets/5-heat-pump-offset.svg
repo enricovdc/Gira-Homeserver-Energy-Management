@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1652 996" width="1652" height="996" role="img" aria-label="Worksheet 5 - Heat pump offset" font-family="Inter,Segoe UI,Tahoma,Arial,sans-serif"><rect width="1652" height="996" fill="#fff"/><rect x=".5" y=".5" width="1651" height="995" fill="none" stroke="#cbd5e1"/>
+<rect x="1" y="1" width="1650" height="44" fill="#f1f5f9"/>
+<text x="24" y="20" font-size="14" font-weight="700" text-anchor="start" fill="#0f172a">Worksheet 5 - Heat pump offset</text>
+<text x="24" y="37" font-size="11" font-weight="400" text-anchor="start" fill="#475569">+2 K when cheap, +5 K when an expensive block follows, -3 K when expensive. Lowering needs all comfort checks, raising needs a free connection.</text>
+<path d="M216 120L296 120 M216 248L296 248 M216 504L296 504 M196 464L216 464 M216 120L216 504" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="216" cy="248" r="2.6" fill="#c0392b"/>
+<circle cx="216" cy="464" r="2.6" fill="#c0392b"/>
+<path d="M224 376L296 376 M196 480L224 480 M224 376L224 480" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M240 632L296 632 M196 496L240 496 M240 496L240 632" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M232 760L296 760 M196 512L232 512 M232 512L232 760" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M208 888L296 888 M196 528L208 528 M208 528L208 888" fill="none" stroke="#c0392b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M496 368L550 368 M468 152L496 152 M496 152L496 368" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M480 384L550 384 M480 512L550 512 M468 408L480 408 M480 384L480 512" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="480" cy="408" r="2.6" fill="#64748b"/>
+<path d="M488 496L550 496 M468 280L488 280 M488 280L488 496" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M504 624L550 624 M468 536L504 536 M504 536L504 624" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M512 640L550 640 M468 664L512 664 M512 640L512 664" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M520 656L550 656 M468 792L520 792 M520 656L520 792" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M528 672L550 672 M468 920L528 920 M528 672L528 920" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M734 408L806 408 M1426 512L1456 512 M734 964L1426 964 M722 400L734 400 M734 400L734 964 M1426 512L1426 964" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<circle cx="734" cy="408" r="2.6" fill="#64748b"/>
+<path d="M742 504L806 504 M722 528L742 528 M742 504L742 528" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M750 600L806 600 M722 656L750 656 M750 600L750 656" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M990 496L1028 496 M978 408L990 408 M990 408L990 496" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M998 512L1028 512 M978 504L998 504 M998 504L998 512" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1212 504L1242 504 M1200 496L1212 496 M1212 496L1212 504" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1220 520L1242 520 M1006 973L1220 973 M978 600L1006 600 M1220 520L1220 973 M1006 600L1006 973" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M1434 496L1456 496 M1414 504L1434 504 M1434 496L1434 504" fill="none" stroke="#64748b" stroke-width="1.3" stroke-linecap="square"/>
+<rect x="24" y="436" width="172" height="106" fill="#fff" stroke="#52525b"/>
+<rect x="24.5" y="436.5" width="171" height="19" fill="#4f9c4f"/>
+<text x="31" y="450" font-size="11" font-weight="700" text-anchor="start" fill="#fff">Input box</text>
+<rect x="192" y="460" width="8" height="8" fill="#e0685f"/>
+<text x="187" y="467.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">CON_PriceLevelSlow</text>
+<rect x="192" y="476" width="8" height="8" fill="#e0685f"/>
+<text x="187" y="483.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">CON_LoadLevel</text>
+<rect x="192" y="492" width="8" height="8" fill="#e0685f"/>
+<text x="187" y="499.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">HP_DhwTemp</text>
+<rect x="192" y="508" width="8" height="8" fill="#e0685f"/>
+<text x="187" y="515.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">HP_BufferTemp</text>
+<rect x="192" y="524" width="8" height="8" fill="#e0685f"/>
+<text x="187" y="531.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">HP_OutdoorTemp</text>
+<rect x="296" y="80" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="80.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="94" font-size="11" font-weight="700" text-anchor="start" fill="#111827">IsPreload</text>
+<text x="303" y="107" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater or equal [9021]</text>
+<rect x="292" y="116" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="123.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="132" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="139.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="129.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="139.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">3</text>
+<rect x="464" y="116" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="123.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="132" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="139.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="148" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="155.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="164" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="171.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="296" y="208" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="208.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="222" font-size="11" font-weight="700" text-anchor="start" fill="#111827">IsCheap</text>
+<text x="303" y="235" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater or equal [9021]</text>
+<rect x="292" y="244" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="251.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="260" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="267.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="257.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="267.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">2</text>
+<rect x="464" y="244" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="251.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="260" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="267.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="276" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="283.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="292" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="299.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="296" y="336" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="336.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="350" font-size="11" font-weight="700" text-anchor="start" fill="#111827">NotShed</text>
+<text x="303" y="363" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Less [9022]</text>
+<rect x="292" y="372" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="379.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="388" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="395.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="385.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="395.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">4</text>
+<rect x="464" y="372" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="379.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="388" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="395.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="404" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="411.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="420" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="427.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="296" y="464" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="464.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="478" font-size="11" font-weight="700" text-anchor="start" fill="#111827">IsExpensive</text>
+<text x="303" y="491" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Less [9022]</text>
+<rect x="292" y="500" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="507.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="516" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="523.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="513.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="523.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">1</text>
+<rect x="464" y="500" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="507.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="516" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="523.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="532" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="539.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="548" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="555.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="296" y="592" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="592.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="606" font-size="11" font-weight="700" text-anchor="start" fill="#111827">DhwOk</text>
+<text x="303" y="619" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater or equal [9021]</text>
+<rect x="292" y="628" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="635.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="644" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="651.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="641.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="651.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">42.0</text>
+<rect x="464" y="628" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="635.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="644" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="651.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="660" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="667.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="676" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="683.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="296" y="720" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="720.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="734" font-size="11" font-weight="700" text-anchor="start" fill="#111827">BufferOk</text>
+<text x="303" y="747" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater or equal [9021]</text>
+<rect x="292" y="756" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="763.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="772" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="779.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="769.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="779.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">28.0</text>
+<rect x="464" y="756" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="763.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="772" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="779.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="788" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="795.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="804" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="811.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="296" y="848" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="296.5" y="848.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="303" y="862" font-size="11" font-weight="700" text-anchor="start" fill="#111827">OutdoorOk</text>
+<text x="303" y="875" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Greater or equal [9021]</text>
+<rect x="292" y="884" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="891.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="292" y="900" width="8" height="8" fill="#5cb85c"/>
+<text x="305" y="907.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="253" y="897.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="271.5" y="907.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">-5.0</text>
+<rect x="464" y="884" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="891.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="464" y="900" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="907.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="464" y="916" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="923.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="464" y="932" width="8" height="8" fill="#e0685f"/>
+<text x="459" y="939.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="550" y="328" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="550.5" y="328.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="557" y="342" font-size="11" font-weight="700" text-anchor="start" fill="#111827">MayPreload</text>
+<text x="557" y="355" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 2 in [9002]</text>
+<rect x="546" y="364" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="371.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="546" y="380" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="387.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="718" y="364" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="371.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="718" y="380" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="387.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="718" y="396" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="403.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="718" y="412" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="419.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="550" y="456" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="550.5" y="456.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="557" y="470" font-size="11" font-weight="700" text-anchor="start" fill="#111827">MayRaise</text>
+<text x="557" y="483" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 2 in [9002]</text>
+<rect x="546" y="492" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="499.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="546" y="508" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="515.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="718" y="492" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="499.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="718" y="508" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="515.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="718" y="524" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="531.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="718" y="540" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="547.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="550" y="584" width="172" height="102" fill="#fff" stroke="#52525b"/>
+<rect x="550.5" y="584.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="557" y="598" font-size="11" font-weight="700" text-anchor="start" fill="#111827">MayLower</text>
+<text x="557" y="611" font-size="10" font-weight="400" text-anchor="start" fill="#374151">AND, 4 in [9003]</text>
+<rect x="546" y="620" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="627.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="546" y="636" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="643.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="546" y="652" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="659.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E3</text>
+<rect x="546" y="668" width="8" height="8" fill="#5cb85c"/>
+<text x="559" y="675.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E4</text>
+<rect x="718" y="620" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="627.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="718" y="636" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="643.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A2 neg</text>
+<rect x="718" y="652" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="659.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A3 (sbc)</text>
+<rect x="718" y="668" width="8" height="8" fill="#e0685f"/>
+<text x="713" y="675.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A4 neg (sbc)</text>
+<rect x="806" y="368" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="806.5" y="368.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="813" y="382" font-size="11" font-weight="700" text-anchor="start" fill="#111827">PreloadStep</text>
+<text x="813" y="395" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Multiplication [9037]</text>
+<rect x="802" y="404" width="8" height="8" fill="#5cb85c"/>
+<text x="815" y="411.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="802" y="420" width="8" height="8" fill="#5cb85c"/>
+<text x="815" y="427.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="763" y="417.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="781.5" y="427.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">3.0</text>
+<rect x="974" y="404" width="8" height="8" fill="#e0685f"/>
+<text x="969" y="411.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="806" y="464" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="806.5" y="464.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="813" y="478" font-size="11" font-weight="700" text-anchor="start" fill="#111827">CheapStep</text>
+<text x="813" y="491" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Multiplication [9037]</text>
+<rect x="802" y="500" width="8" height="8" fill="#5cb85c"/>
+<text x="815" y="507.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="802" y="516" width="8" height="8" fill="#5cb85c"/>
+<text x="815" y="523.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="763" y="513.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="781.5" y="523.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">2.0</text>
+<rect x="974" y="500" width="8" height="8" fill="#e0685f"/>
+<text x="969" y="507.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="806" y="560" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="806.5" y="560.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="813" y="574" font-size="11" font-weight="700" text-anchor="start" fill="#111827">ExpensiveStep</text>
+<text x="813" y="587" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Multiplication [9037]</text>
+<rect x="802" y="596" width="8" height="8" fill="#5cb85c"/>
+<text x="815" y="603.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="802" y="612" width="8" height="8" fill="#5cb85c"/>
+<text x="815" y="619.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="763" y="609.5" width="37" height="13" fill="#fff6d8" stroke="#d9a300"/>
+<text x="781.5" y="619.6" font-size="10" font-weight="400" text-anchor="middle" fill="#5b4636">3.0</text>
+<rect x="974" y="596" width="8" height="8" fill="#e0685f"/>
+<text x="969" y="603.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1028" y="456" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="1028.5" y="456.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="1035" y="470" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Raise</text>
+<text x="1035" y="483" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Addition [9035]</text>
+<rect x="1024" y="492" width="8" height="8" fill="#5cb85c"/>
+<text x="1037" y="499.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="1024" y="508" width="8" height="8" fill="#5cb85c"/>
+<text x="1037" y="515.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="1196" y="492" width="8" height="8" fill="#e0685f"/>
+<text x="1191" y="499.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1242" y="464" width="172" height="70" fill="#fff" stroke="#52525b"/>
+<rect x="1242.5" y="464.5" width="171" height="31" fill="#e5e7eb"/>
+<text x="1249" y="478" font-size="11" font-weight="700" text-anchor="start" fill="#111827">Offset</text>
+<text x="1249" y="491" font-size="10" font-weight="400" text-anchor="start" fill="#374151">Subtraction [9036]</text>
+<rect x="1238" y="500" width="8" height="8" fill="#5cb85c"/>
+<text x="1251" y="507.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E1</text>
+<rect x="1238" y="516" width="8" height="8" fill="#5cb85c"/>
+<text x="1251" y="523.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">E2</text>
+<rect x="1410" y="500" width="8" height="8" fill="#e0685f"/>
+<text x="1405" y="507.6" font-size="10" font-weight="400" text-anchor="end" fill="#1f2937">A1</text>
+<rect x="1456" y="468" width="172" height="58" fill="#fff" stroke="#52525b"/>
+<rect x="1456.5" y="468.5" width="171" height="19" fill="#3a6ea5"/>
+<text x="1463" y="482" font-size="11" font-weight="700" text-anchor="start" fill="#fff">Connector out</text>
+<rect x="1452" y="492" width="8" height="8" fill="#5cb85c"/>
+<text x="1465" y="499.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_HpOffset</text>
+<rect x="1452" y="508" width="8" height="8" fill="#5cb85c"/>
+<text x="1465" y="515.6" font-size="10" font-weight="400" text-anchor="start" fill="#1f2937">CON_HpPreload</text></svg>
